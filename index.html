@@ -25,7 +25,7 @@ function syncAccountLinks() {
 
   document.title = siteName;
   document.querySelectorAll('[data-site-name]').forEach(function(el) {
-    el.textContent = siteName;
+    el.textContent = TF TOPUP;
   });
   document.querySelectorAll('[data-site-logo]').forEach(function(el) {
     el.alt = siteName;
@@ -69,7 +69,7 @@ function syncAccountLinks() {
   }
 
   bindLinks('[data-link="telegram-channel"]', validTgCh);
-  bindLinks('[data-link="telegram-group"]', validTgGrp);
+  bindLinks('[data-link="telegram-group"]">https://tf-topup.onrender.com;
   bindLinks('[data-link="youtube-channel"]', validYtCh);
 
   // নোটিফিকেশন পপআপের লেখা (account.js এর notification_text)
@@ -558,7 +558,7 @@ html,body,.pk,.po,.btn,.pay,.q,.card,.nav a,.pv-back{touch-action:manipulation}
     <div class="pv-body">
       <label class="lbl" for="uid">প্লেয়ার আইডি বসান</label>
       <input class="inp" id="uid" type="text" inputmode="numeric" autocomplete="off" placeholder="প্লেয়ার আইডি বসান">
-      <button class="btn" type="button" id="chkBtn">আপনার গেম আইডির নাম চেক করুন</button>
+      <button class="btn" type="button" id="chkBtn"></button>
       <div class="pname" id="pname"></div>
     </div>
   </section>
